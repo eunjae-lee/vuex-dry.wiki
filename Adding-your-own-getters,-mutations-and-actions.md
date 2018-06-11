@@ -28,8 +28,8 @@ Module.build({
     }
   },
   actions: {
-    randomName({ commit }) {
-      const name = nameUtil.generateRandomName();
+    async randomName({ commit }) {
+      const name = await nameService.getRandomName();
       commit("name$assign", name);
       return name;
     }
