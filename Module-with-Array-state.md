@@ -1,5 +1,3 @@
-# Module with Array state
-
 ```js
 Module.build({
   state() {
