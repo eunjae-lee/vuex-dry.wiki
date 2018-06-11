@@ -2,4 +2,4 @@
 2. [Adding your own getters, mutations and actions]()
 3. [Module with Array state](https://github.com/eunjae-lee/vuex-dry/wiki/Module-with-Array-state)
 4. [Module with Object state](https://github.com/eunjae-lee/vuex-dry/wiki/Module-with-Object-state)
-5. [Component-side mapping]()
+5. [Component-side mapping](https://github.com/eunjae-lee/vuex-dry/wiki/Component-side-mapping)
