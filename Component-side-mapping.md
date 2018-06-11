@@ -1,3 +1,4 @@
+At store-side,
 ```js
 Module.build({
   state() {
@@ -13,6 +14,7 @@ Module.build({
 })
 ```
 
+At component-side,
 ```js
 import { get, sync, action } from "vuex-dry";
 ```
