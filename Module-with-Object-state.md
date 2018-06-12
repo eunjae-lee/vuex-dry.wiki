@@ -19,7 +19,7 @@ Module.build({
 });
 ```
 
-All the properties have to be declared at the first place, so that `vuex-dry` can check if what you're trying to do is valid or not.
+All the properties have to be declared in the first place so that `vuex-dry` can check if what you're trying to do is valid or not.
 
 The things added for object are the following.
 
