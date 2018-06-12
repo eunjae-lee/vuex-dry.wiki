@@ -61,7 +61,7 @@ store.commit("myModule/posts$update", {
 });
 ```
 
-You can also put a column name at `test` like:
+You can also put a column name into `test` like:
 
 ```js
 store.commit("myModule/posts$update", {
@@ -70,7 +70,7 @@ store.commit("myModule/posts$update", {
 });
 ```
 
-Then it will find a post of which id is same with `myPost.id`, update it with `myPost`. So it's effectively same with:
+Then it will find a post where its id is same with `myPost.id`, update it with `myPost`. So it's effectively same with:
 
 ```js
 store.commit("myModule/posts$update", {
