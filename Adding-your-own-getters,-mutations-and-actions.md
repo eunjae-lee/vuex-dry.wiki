@@ -10,7 +10,7 @@ Module.build({
 });
 ```
 
-However you, of course, can add your own getters, mutations and actions.
+However you, of course, can add your own getters, mutations, and actions.
 
 ```js
 Module.build({
