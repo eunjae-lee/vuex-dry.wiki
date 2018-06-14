@@ -25,8 +25,8 @@ Module.build({
     upperCaseName: state => (state.name || "").toUpperCase()
   },
   mutations: {
-    makeItUpperCase (state) {
-      state.name = (state.name || "").toUpperCase();
+    reverseName (state) {
+      state.name = (state.name || "").split("").reverse().join("");
     }
   },
   actions: {
